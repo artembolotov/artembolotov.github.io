@@ -3,7 +3,7 @@ title: "Claude → Cursor"
 description: "Заблокировали два аккаунта Claude из‑за национальности. Перешёл на Cursor."
 tags: [notes]
 image: /blog/img/2026-11-24-claude-to-cursor/og-image.png
-draft: true
+draft: false
 ---
 
 Это Claude Code. И он прекрасно работает на моём компьютере, несмотря на блокировку двух аккаунтов. Просто чуть дороже.
